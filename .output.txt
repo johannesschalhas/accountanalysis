@@ -1,0 +1,831 @@
+
+ RUN  v4.1.4 C:/work/workspace/playground/accountanalysis
+stdout | repro.spec.ts > TransactionService > should parse the provided CSV file
+CSV Content length: 388612
+parseCsv called with content length: 388612
+Papa.parse complete {
+  data: [
+    [
+      '03.04.2023',
+      'Zahlungsreferenz: BILLA DANKT  2320  K1   31.03. 18:15 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '31.03.2023',
+      '-21,25',
+      'EUR',
+      '01.04.2023 03:53:15:036'
+    ],
+    [
+      '03.04.2023',
+      'Verwendungszweck: HM AT0109 WIEN 1070 Zahlungsreferenz: POS          84,15 AT  K1   31.03. 17:54 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '31.03.2023',
+      '-84,15',
+      'EUR',
+      '01.04.2023 07:49:40:087'
+    ],
+    [
+      '03.04.2023',
+      'Verwendungszweck: DEICHMANN WIEN 0187 WIEN 1070 Zahlungsreferenz: POS          19,98 AT  K1   31.03. 15:20 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '31.03.2023',
+      '-19,98',
+      'EUR',
+      '01.04.2023 11:40:21:736'
+    ],
+    [
+      '03.04.2023',
+      'Zahlungsreferenz: BILLA DANKT  2320  K1   01.04. 13:04 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '01.04.2023',
+      '-65,55',
+      'EUR',
+      '01.04.2023 13:08:12:626'
+    ],
+    [
+      '03.04.2023',
+      'Verwendungszweck: HM AT0109 WIEN 1070 Zahlungsreferenz: POS          40,98 AT  K1   01.04. 15.37 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '01.04.2023',
+      '40,98',
+      'EUR',
+      '02.04.2023 14:22:39:969'
+    ],
+    [
+      '03.04.2023',
+      'Zahlungsempfänger: Wiener Staedtische Versicherung AG Verwendungszweck: Polizze Nr. 1080458167 / bisherige Polizze Nr. 0112218-1 IBAN Zahlungsempfänger: AT802011140310007618 BIC Zahlungsempfänger: GIBAATWWXXX Empfänger-Kennung: AT18ZZZ00000003104 Auftraggeberreferenz: 763603084259 Mandat: 10804581672016092301, 23.09.2016',
+      '03.04.2023',
+      '-323,75',
+      'EUR',
+      '03.04.2023 01:05:14:871'
+    ],
+    [
+      '03.04.2023',
+      'Zahlungsempfänger: Wiener Staedtische Versicherung AG Verwendungszweck: Polizze Nr. 1081334335 / bisherige Polizze Nr. P450529-1 IBAN Zahlungsempfänger: AT802011140310007618 BIC Zahlungsempfänger: GIBAATWWXXX Empfänger-Kennung: AT18ZZZ00000003104 Auftraggeberreferenz: 763603084260 Mandat: 10813343352017021301, 13.02.2017',
+      '03.04.2023',
+      '-17,13',
+      'EUR',
+      '03.04.2023 01:05:14:888'
+    ],
+    [
+      '03.04.2023',
+      'Zahlungsempfänger: VERBUND AG Verwendungszweck: VERBUND AG Strom -KdNr:30432393 AnlNr:3002007676 RGNr:3402302298838 -N etto EUR 221,67 zzgl. 20 USt. EUR 44,33 -Neustiftgasse 72/3/6, 1070 W IBAN Zahlungsempfänger: AT593100000100819128 BIC Zahlungsempfänger: RZBAATWWXXX Empfänger-Kennung: AT21ZZZ00000001595 Auftraggeberreferenz: 200149658301 Mandat: 407640, 10.03.2014',
+      '03.04.2023',
+      '-266,00',
+      'EUR',
+      '03.04.2023 01:25:52:745'
+    ],
+    [
+      '03.04.2023',
+      'Zahlungsempfänger: GENERALI VERSICHERUNG AG Verwendungszweck: Pol. 000-2891-3678 UV Unfallversicherung Schalhas Johannes - fällig 01 .04.2023 Folgeprämie meine.generali.at IBAN Zahlungsempfänger: AT861515000501088173 BIC Zahlungsempfänger: OBKLAT2LXXX Empfänger-Kennung: AT44ZZZ00000002054 Auftraggeberreferenz: 039413636646 Mandat: E0028913678-00001, 03.07.2017',
+      '03.04.2023',
+      '-29,16',
+      'EUR',
+      '03.04.2023 01:56:57:480'
+    ],
+    [
+      '03.04.2023',
+      'Zahlungsempfänger: WWK Lebensversicherung Verwendungszweck: WWK 25811281 bis 30.04.23 WWK PremiumRisk sterreich (mit konstanter VS ) SCHALHAS JOHANNES IBAN Zahlungsempfänger: DE37700500000007035540 BIC Zahlungsempfänger: BYLADEMMXXX Empfänger-Kennung: DE81WWK00000069127 Auftraggeberreferenz: L30799921365 Mandat: 25811281V001, 20.09.2016 Urspr. Empfänger: WWK Lebensversicherung auf',
+      '03.04.2023',
+      '-29,67',
+      'EUR',
+      '03.04.2023 02:20:28:204'
+    ],
+    [
+      '03.04.2023',
+      'KONFORM Dau.Nr.400/00230619 Empfänger: Margarethe Thurner Peter Grafgasse 15, 9061 KLAGE Zahlungsreferenz: Miete Neustiftgasse 72/3/6 IBAN Empfänger: AT163935800001904945 BIC Empfänger: RZKTAT2KXXX',
+      '03.04.2023',
+      '-1421,00',
+      'EUR',
+      '03.04.2023 03:24:49:456'
+    ],
+    [
+      '03.04.2023',
+      'KONFORM Dau.Nr.401/00230620 Empfänger: Margarethe Thurner Peter Grafgasse 15, 9061 KLAGE Zahlungsreferenz: Miete Neustiftgasse Garage IBAN Empfänger: AT163935800001904945 BIC Empfänger: RZKTAT2KXXX',
+      '03.04.2023',
+      '-130,00',
+      'EUR',
+      '03.04.2023 03:24:49:467'
+    ],
+    [
+      '03.04.2023',
+      'KONFORM Dau.Nr.402/00230621 Empfänger: Maja Ableitinger Verwendungszweck: Taschengeld IBAN Empfänger: AT072011184665300200 BIC Empfänger: GIBAATWWXXX',
+      '03.04.2023',
+      '-10,00',
+      'EUR',
+      '03.04.2023 03:24:49:472'
+    ],
+    [
+      '03.04.2023',
+      'Verwendungszweck: CAFE RESTAURANT HUMMEL WIEN 1080 Zahlungsreferenz: POS          44,00 AT  K1   31.03. 14:31 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '31.03.2023',
+      '-44,00',
+      'EUR',
+      '03.04.2023 09:03:01:376'
+    ],
+    [
+      '03.04.2023',
+      'Zahlungsreferenz: BILLA DANKT  2320  K1   03.04. 16:40 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '03.04.2023',
+      '-12,01',
+      'EUR',
+      '03.04.2023 16:51:08:040'
+    ],
+    [
+      '04.04.2023',
+      'Auftraggeber: Jutta Ableitinger Verwendungszweck: Miete Wohnung IBAN Auftraggeber: AT494300032526844009 BIC Auftraggeber: VBOEATWWXXX Urspr. Empfänger: Jutta Ableitinger...',
+      '04.04.2023',
+      '1000,00',
+      'EUR',
+      '04.04.2023 08:19:51:173'
+    ],
+    [
+      '06.04.2023',
+      'Zahlungsempfänger: Aladin Prosic Verwendungszweck: Essengeldabrechnung 03/2023 RG 2300848 Maja Ableitinger IBAN Zahlungsempfänger: AT902011128914241604 BIC Zahlungsempfänger: GIBAATWWXXX Empfänger-Kennung: AT14ZZZ00000074374 Auftraggeberreferenz: SWEETSALTY77c022d3d06a654a459766 Mandat: MA30097, 10.09.2022',
+      '06.04.2023',
+      '-88,50',
+      'EUR',
+      '06.04.2023 01:09:53:006'
+    ],
+    [
+      '11.04.2023',
+      'Zahlungsreferenz: HOFER DANKT  2322  K1   08.04. 15:57 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '08.04.2023',
+      '-17,73',
+      'EUR',
+      '08.04.2023 15:59:13:593'
+    ],
+    [
+      '13.04.2023',
+      'Zahlungsreferenz: ARTIS CENTER 2520  K1   12.04. 16:57 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '12.04.2023',
+      '-25,20',
+      'EUR',
+      '13.04.2023 00:29:55:043'
+    ],
+    [
+      '17.04.2023',
+      'Zahlungsreferenz: MCDONALDS 2  2360  K1   14.04. 17:54 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '14.04.2023',
+      '-19,40',
+      'EUR',
+      '15.04.2023 00:37:39:457'
+    ],
+    [
+      '17.04.2023',
+      'Zahlungsreferenz: BILLA DANKT  2320  K1   15.04. 15:39 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '15.04.2023',
+      '-85,35',
+      'EUR',
+      '15.04.2023 15:52:05:905'
+    ],
+    [
+      '17.04.2023',
+      'Zahlungsempfänger: Bildungsdirektion für WienWipplingerstraße 28, 1010 Wien Verwendungszweck: KOGS (Tagesbetreuung) 329080360017 IBAN Zahlungsempfänger: AT660100000005230002 BIC Zahlungsempfänger: BUNDATWWXXX Empfänger-Kennung: AT28LS100000002536 Auftraggeberreferenz: LS116720230407001978 Mandat: LS1XX202208301000939Tagesbetreuung, 30.08.2022',
+      '17.04.2023',
+      '-70,40',
+      'EUR',
+      '17.04.2023 01:10:51:860'
+    ],
+    [
+      '17.04.2023',
+      'Zahlungsempfänger: WIEN ENERGIE GmbH Verwendungszweck: WAERME EC-KDNR. 8370002002, TB MAR./APR. 2023, NO: 1070 Wien, Neustift gasse 72/3/6 IBAN Zahlungsempfänger: AT031200000696282318 BIC Zahlungsempfänger: BKAUATWWXXX Empfänger-Kennung: AT17ZZZ00000004189 Auftraggeberreferenz: 000343495750 Mandat: 1000000142729, 01.12.2013',
+      '17.04.2023',
+      '-296,00',
+      'EUR',
+      '17.04.2023 01:22:07:810'
+    ],
+    [
+      '17.04.2023',
+      'Zahlungsreferenz: BCKEREI CAFE 3154  K1   17.04. 16:38 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '17.04.2023',
+      '-14,05',
+      'EUR',
+      '17.04.2023 16:42:14:214'
+    ],
+    [
+      '17.04.2023',
+      'Zahlungsreferenz: BCKEREI CAFE 3154  K1   17.04. 17:28 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '17.04.2023',
+      '-8,85',
+      'EUR',
+      '17.04.2023 17:38:07:492'
+    ],
+    [
+      '18.04.2023',
+      'Verwendungszweck: ANKERBROT WIEN 1010 Zahlungsreferenz: POS           4,25 AT  K1   17.04. 15:58 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '17.04.2023',
+      '-4,25',
+      'EUR',
+      '18.04.2023 07:25:32:675'
+    ],
+    [
+      '19.04.2023',
+      'Zahlungsreferenz: BILLA DANKT  2320  K1   18.04. 17:55 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '18.04.2023',
+      '-24,83',
+      'EUR',
+      '19.04.2023 00:34:32:740'
+    ],
+    [
+      '24.04.2023',
+      'Zahlungsreferenz: BILLA DANKT  2320  K1   21.04. 19:17 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '21.04.2023',
+      '-40,49',
+      'EUR',
+      '22.04.2023 00:53:30:996'
+    ],
+    [
+      '24.04.2023',
+      'Zahlungsreferenz: STRIKE BOWLI 2351  K1   22.04. 15:24 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '22.04.2023',
+      '-40,00',
+      'EUR',
+      '22.04.2023 16:00:01:904'
+    ],
+    [
+      '24.04.2023',
+      'Zahlungsreferenz: MCDONALDS207 2340  K1   22.04. 17:43 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '22.04.2023',
+      '-10,10',
+      'EUR',
+      '23.04.2023 00:24:29:066'
+    ],
+    [
+      '27.04.2023',
+      'Zahlungsreferenz: BCKEREI CAFE 3154  K1   27.04. 16:26 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '27.04.2023',
+      '-7,90',
+      'EUR',
+      '27.04.2023 16:36:08:043'
+    ],
+    [
+      '28.04.2023',
+      'Auftraggeber: Johannes Schalhas Verwendungszweck: Familienkosten IBAN Auftraggeber: AT363293900001924943 BIC Auftraggeber: RLNWATWW939',
+      '28.04.2023',
+      '2000,00',
+      'EUR',
+      '28.04.2023 01:21:52:662'
+    ],
+    [
+      '02.05.2023',
+      'Zahlungsreferenz: BILLA DANKT  2320  K1   29.04. 13:04 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '29.04.2023',
+      '-28,27',
+      'EUR',
+      '29.04.2023 13:13:08:011'
+    ],
+    [
+      '02.05.2023',
+      'Zahlungsreferenz: WESTPOL CAFE 2371  K1   29.04. 15:07 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '29.04.2023',
+      '-54,00',
+      'EUR',
+      '29.04.2023 15:13:11:133'
+    ],
+    [
+      '02.05.2023',
+      'Zahlungsempfänger: Wiener Staedtische Versicherung AG Verwendungszweck: Polizze Nr. 1080458167 / bisherige Polizze Nr. 0112218-1 IBAN Zahlungsempfänger: AT802011140310007618 BIC Zahlungsempfänger: GIBAATWWXXX Empfänger-Kennung: AT18ZZZ00000003104 Auftraggeberreferenz: 766803225476 Mandat: 10804581672016092301, 23.09.2016',
+      '02.05.2023',
+      '-323,75',
+      'EUR',
+      '02.05.2023 01:44:07:870'
+    ],
+    [
+      '02.05.2023',
+      'Zahlungsempfänger: Wiener Staedtische Versicherung AG Verwendungszweck: Polizze Nr. 1081334335 / bisherige Polizze Nr. P450529-1 IBAN Zahlungsempfänger: AT802011140310007618 BIC Zahlungsempfänger: GIBAATWWXXX Empfänger-Kennung: AT18ZZZ00000003104 Auftraggeberreferenz: 766803225477 Mandat: 10813343352017021301, 13.02.2017',
+      '02.05.2023',
+      '-17,13',
+      'EUR',
+      '02.05.2023 01:44:07:877'
+    ],
+    [
+      '02.05.2023',
+      'Zahlungsempfänger: A1 Telekom Austria Aktiengesellschaft Verwendungszweck: ------- A1 TELEKOM - YESSS. -------400001246382 IBAN Zahlungsempfänger: AT791200008353193909 BIC Zahlungsempfänger: BKAUATWWXXX Empfänger-Kennung: AT57ZZZ00000001044 Auftraggeberreferenz: 130321254343 Mandat: 8000008125197, 16.04.2022',
+      '02.05.2023',
+      '-4,63',
+      'EUR',
+      '02.05.2023 02:14:48:548'
+    ],
+    [
+      '02.05.2023',
+      'Zahlungsempfänger: WWK Lebensversicherung Verwendungszweck: WWK 25811281 bis 31.05.23 WWK PremiumRisk sterreich (mit konstanter VS ) SCHALHAS JOHANNES IBAN Zahlungsempfänger: DE37700500000007035540 BIC Zahlungsempfänger: BYLADEMMXXX Empfänger-Kennung: DE81WWK00000069127 Auftraggeberreferenz: L30917256033 Mandat: 25811281V001, 20.09.2016 Urspr. Empfänger: WWK Lebensversicherung auf',
+      '02.05.2023',
+      '-29,67',
+      'EUR',
+      '02.05.2023 02:27:58:637'
+    ],
+    [
+      '02.05.2023',
+      'Zahlungsempfänger: GENERALI VERSICHERUNG AG Verwendungszweck: Pol. 000-2891-3678 UV Unfallversicherung Schalhas Johannes - fällig 01 .05.2023 Folgeprämie meine.generali.at IBAN Zahlungsempfänger: AT861515000501088173 BIC Zahlungsempfänger: OBKLAT2LXXX Empfänger-Kennung: AT44ZZZ00000002054 Auftraggeberreferenz: 054441174171 Mandat: E0028913678-00001, 03.07.2017',
+      '02.05.2023',
+      '-29,16',
+      'EUR',
+      '02.05.2023 02:48:07:731'
+    ],
+    [
+      '02.05.2023',
+      'KONFORM Dau.Nr.400/00207469 Empfänger: Margarethe Thurner Peter Grafgasse 15, 9061 KLAGE Zahlungsreferenz: Miete Neustiftgasse 72/3/6 IBAN Empfänger: AT163935800001904945 BIC Empfänger: RZKTAT2KXXX',
+      '02.05.2023',
+      '-1421,00',
+      'EUR',
+      '02.05.2023 03:03:56:239'
+    ],
+    [
+      '02.05.2023',
+      'KONFORM Dau.Nr.401/00207470 Empfänger: Margarethe Thurner Peter Grafgasse 15, 9061 KLAGE Zahlungsreferenz: Miete Neustiftgasse Garage IBAN Empfänger: AT163935800001904945 BIC Empfänger: RZKTAT2KXXX',
+      '02.05.2023',
+      '-130,00',
+      'EUR',
+      '02.05.2023 03:03:56:248'
+    ],
+    [
+      '02.05.2023',
+      'KONFORM Dau.Nr.402/00207471 Empfänger: Maja Ableitinger Verwendungszweck: Taschengeld IBAN Empfänger: AT072011184665300200 BIC Empfänger: GIBAATWWXXX',
+      '02.05.2023',
+      '-10,00',
+      'EUR',
+      '02.05.2023 03:03:56:252'
+    ],
+    [
+      '02.05.2023',
+      'Verwendungszweck: AVANTI 8624 LANGENLOIS 3550 Zahlungsreferenz: POS          51,09 AT  K1   01.05. 10:05 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '01.05.2023',
+      '-51,09',
+      'EUR',
+      '02.05.2023 08:24:08:521'
+    ],
+    [
+      '02.05.2023',
+      'Zahlungsreferenz: BIPA 1080    2320  K1   02.05. 08:17 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '02.05.2023',
+      '-40,41',
+      'EUR',
+      '02.05.2023 08:48:02:885'
+    ],
+    [
+      '03.05.2023',
+      'Auftraggeber: Jutta Ableitinger Verwendungszweck: Miete Wohnung IBAN Auftraggeber: AT494300032526844009 BIC Auftraggeber: VBOEATWWXXX Urspr. Empfänger: Jutta Ableitinger...',
+      '03.05.2023',
+      '1000,00',
+      'EUR',
+      '03.05.2023 00:57:59:083'
+    ],
+    [
+      '05.05.2023',
+      'Zahlungsreferenz: THALIA       3146  K1   05.05. 15:43 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '05.05.2023',
+      '-39,48',
+      'EUR',
+      '05.05.2023 15:48:15:345'
+    ],
+    [
+      '08.05.2023',
+      'Zahlungsreferenz: HOFER DANKT  2322  K1   06.05. 17:14 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '06.05.2023',
+      '-24,21',
+      'EUR',
+      '06.05.2023 17:17:12:874'
+    ],
+    [
+      '08.05.2023',
+      'Zahlungsreferenz: BILLA DANKT  2320  K1   06.05. 17:30 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '06.05.2023',
+      '-18,08',
+      'EUR',
+      '06.05.2023 17:45:05:202'
+    ],
+    [
+      '08.05.2023',
+      'Verwendungszweck: REIFEN BAUER LANGENLOIS 3550 Zahlungsreferenz: POS          44,00 AT  K1   06.05. 11:56 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '06.05.2023',
+      '-44,00',
+      'EUR',
+      '07.05.2023 15:09:06:495'
+    ],
+    [
+      '08.05.2023',
+      'Verwendungszweck: CAFE RESTAURANT HUMMEL WIEN 1080 Zahlungsreferenz: POS          22,00 AT  K1   05.05. 14:33 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '05.05.2023',
+      '-22,00',
+      'EUR',
+      '08.05.2023 09:16:04:039'
+    ],
+    [
+      '08.05.2023',
+      'Zahlungsreferenz: SB-BEHEBUNG 00027713 K1   08.05. 17:38 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '08.05.2023',
+      '-40,00',
+      'EUR',
+      '08.05.2023 17:39:23:790'
+    ],
+    [
+      '09.05.2023',
+      'Verwendungszweck: SPAR DANKT 4820 WIEN 1070 Zahlungsreferenz: POS          15,01 AT  K1   08.05. 17:37 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '08.05.2023',
+      '-15,01',
+      'EUR',
+      '09.05.2023 08:09:36:372'
+    ],
+    [
+      '10.05.2023',
+      'Zahlungsreferenz: BILLA DANKT  2320  K1   09.05. 18:30 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '09.05.2023',
+      '-40,34',
+      'EUR',
+      '10.05.2023 00:41:04:676'
+    ],
+    [
+      '10.05.2023',
+      'Zahlungsempfänger: Aladin Prosic Verwendungszweck: Essengeldabrechnung 04/2023 RG 2301146 Maja Ableitinger IBAN Zahlungsempfänger: AT902011128914241604 BIC Zahlungsempfänger: GIBAATWWXXX Empfänger-Kennung: AT14ZZZ00000074374 Auftraggeberreferenz: SWEETSALTY4d90f8ccbdfc0d1d31ba34 Mandat: MA30097, 10.09.2022',
+      '10.05.2023',
+      '-53,10',
+      'EUR',
+      '10.05.2023 00:50:34:201'
+    ],
+    [
+      '11.05.2023',
+      'Zahlungsreferenz: BCKEREI CAFE 3154  K1   10.05. 17:30 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '10.05.2023',
+      '-10,75',
+      'EUR',
+      '11.05.2023 00:33:40:425'
+    ],
+    [
+      '12.05.2023',
+      'Zahlungsreferenz: BILLA DANKT  2320  K1   12.05. 16:14 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '12.05.2023',
+      '-19,28',
+      'EUR',
+      '12.05.2023 16:19:11:162'
+    ],
+    [
+      '12.05.2023',
+      'Zahlungsreferenz: BILLA DANKT  2320  K1   12.05. 16:17 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '12.05.2023',
+      '-2,49',
+      'EUR',
+      '12.05.2023 16:50:03:993'
+    ],
+    [
+      '15.05.2023',
+      'Zahlungsreferenz: DM-FIL. 0198 3151  K1   13.05. 13:48 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '13.05.2023',
+      '-5,80',
+      'EUR',
+      '13.05.2023 13:50:54:334'
+    ],
+    [
+      '15.05.2023',
+      'Zahlungsreferenz: ZARA 3113    3149  K1   13.05. 16:11 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '13.05.2023',
+      '-102,85',
+      'EUR',
+      '13.05.2023 16:58:01:775'
+    ],
+    [
+      '15.05.2023',
+      'Verwendungszweck: DOHNAL - HAUS DES K WIEN 1070 Zahlungsreferenz: POS           6,11 AT  K1   13.05. 15:02 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '13.05.2023',
+      '-6,11',
+      'EUR',
+      '14.05.2023 16:41:37:289'
+    ],
+    [
+      '15.05.2023',
+      'Verwendungszweck: STARBUCKS 40206 WIEN 1070 Zahlungsreferenz: POS          11,40 AT  K1   13.05. 15:09 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '13.05.2023',
+      '-11,40',
+      'EUR',
+      '14.05.2023 16:41:37:845'
+    ],
+    [
+      '15.05.2023',
+      'Verwendungszweck: BILDERBOX WIEN 1070 Zahlungsreferenz: POS          17,40 AT  K1   13.05. 17:08 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '13.05.2023',
+      '-17,40',
+      'EUR',
+      '14.05.2023 16:41:45:703'
+    ],
+    [
+      '15.05.2023',
+      'Verwendungszweck: BILDERBOX WIEN 1070 Zahlungsreferenz: POS          12,00 AT  K1   13.05. 17:10 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '13.05.2023',
+      '-12,00',
+      'EUR',
+      '14.05.2023 16:41:45:813'
+    ],
+    [
+      '15.05.2023',
+      'Zahlungsempfänger: Bildungsdirektion für WienWipplingerstraße 28, 1010 Wien Verwendungszweck: KOGS (Tagesbetreuung) 329080360017 IBAN Zahlungsempfänger: AT660100000005230002 BIC Zahlungsempfänger: BUNDATWWXXX Empfänger-Kennung: AT28LS100000002536 Auftraggeberreferenz: LS120820230508001973 Mandat: LS1XX202208301000939Tagesbetreuung, 30.08.2022',
+      '15.05.2023',
+      '-70,40',
+      'EUR',
+      '15.05.2023 01:12:39:957'
+    ],
+    [
+      '15.05.2023',
+      'Verwendungszweck: SPIELWAREN HEINZ WIEN 1070 Zahlungsreferenz: POS           7,49 AT  K1   13.05. 16:17 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '13.05.2023',
+      '-7,49',
+      'EUR',
+      '15.05.2023 09:32:34:666'
+    ],
+    [
+      '15.05.2023',
+      'Verwendungszweck: MASCHU-MASCHU GASTRONO WIEN 1070 Zahlungsreferenz: POS          37,00 AT  K1   13.05. 14:35 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '13.05.2023',
+      '-37,00',
+      'EUR',
+      '15.05.2023 10:20:15:285'
+    ],
+    [
+      '15.05.2023',
+      'Verwendungszweck: ESSENZ-APOTHEKE NEUBAU WIEN 1070 Zahlungsreferenz: POS          10,60 AT  K1   14.05. 13:32 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '14.05.2023',
+      '-10,60',
+      'EUR',
+      '15.05.2023 10:20:29:533'
+    ],
+    [
+      '15.05.2023',
+      'Zahlungsreferenz: BCKEREI CAFE 3154  K1   15.05. 16:25 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '15.05.2023',
+      '-1,90',
+      'EUR',
+      '15.05.2023 16:32:12:154'
+    ],
+    [
+      '16.05.2023',
+      'Verwendungszweck: ATM S6EE5009 WIEN 1010 Zahlungsreferenz: ATM          70,00 AT  K1   15.05. 19:24 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '15.05.2023',
+      '-70,00',
+      'EUR',
+      '16.05.2023 11:03:54:091'
+    ],
+    [
+      '17.05.2023',
+      'Zahlungsreferenz: BCKEREI CAFE 3154  K1   17.05. 17:08 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '17.05.2023',
+      '-4,50',
+      'EUR',
+      '17.05.2023 17:20:08:756'
+    ],
+    [
+      '19.05.2023',
+      'Verwendungszweck: STARBUCKS 40213 WIEN 1010 Zahlungsreferenz: POS          15,90 AT  K1   18.05. 15:26 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '18.05.2023',
+      '-15,90',
+      'EUR',
+      '19.05.2023 08:59:35:206'
+    ],
+    [
+      '22.05.2023',
+      'Verwendungszweck: ENAT1999 TEXING 3242             ENTGELT: 1,95 EUR Zahlungsreferenz: ATM         150,00 AT  K1   19.05. 12:07 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '19.05.2023',
+      '-151,95',
+      'EUR',
+      '20.05.2023 12:29:31:020'
+    ],
+    [
+      '22.05.2023',
+      'Zahlungsreferenz: BCKEREI CAFE 3154  K1   22.05. 16:29 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '22.05.2023',
+      '-7,90',
+      'EUR',
+      '22.05.2023 16:57:03:975'
+    ],
+    [
+      '24.05.2023',
+      'Zahlungsreferenz: BIPA 1080    2320  K1   24.05. 16:52 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '24.05.2023',
+      '-35,01',
+      'EUR',
+      '24.05.2023 16:57:12:984'
+    ],
+    [
+      '30.05.2023',
+      'Verwendungszweck: CAFE RESTAURANT HUMMEL WIEN 1080 Zahlungsreferenz: POS          60,00 AT  K1   26.05. 15:05 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '26.05.2023',
+      '-60,00',
+      'EUR',
+      '29.05.2023 08:53:02:270'
+    ],
+    [
+      '31.05.2023',
+      'Auftraggeber: Johannes Schalhas Verwendungszweck: Familienkosten IBAN Auftraggeber: AT363293900001924943 BIC Auftraggeber: RLNWATWW939',
+      '31.05.2023',
+      '2000,00',
+      'EUR',
+      '31.05.2023 01:12:00:773'
+    ],
+    [
+      '01.06.2023',
+      'Zahlungsempfänger: Wiener Staedtische Versicherung AG Verwendungszweck: Polizze Nr. 1080458167 / bisherige Polizze Nr. 0112218-1 IBAN Zahlungsempfänger: AT802011140310007618 BIC Zahlungsempfänger: GIBAATWWXXX Empfänger-Kennung: AT18ZZZ00000003104 Auftraggeberreferenz: 766403142617 Mandat: 10804581672016092301, 23.09.2016',
+      '01.06.2023',
+      '-323,75',
+      'EUR',
+      '01.06.2023 03:41:45:641'
+    ],
+    [
+      '01.06.2023',
+      'Zahlungsempfänger: Wiener Staedtische Versicherung AG Verwendungszweck: Polizze Nr. 1081334335 / bisherige Polizze Nr. P450529-1 IBAN Zahlungsempfänger: AT802011140310007618 BIC Zahlungsempfänger: GIBAATWWXXX Empfänger-Kennung: AT18ZZZ00000003104 Auftraggeberreferenz: 766403142618 Mandat: 10813343352017021301, 13.02.2017',
+      '01.06.2023',
+      '-17,13',
+      'EUR',
+      '01.06.2023 03:41:45:655'
+    ],
+    [
+      '01.06.2023',
+      'Zahlungsempfänger: GENERALI VERSICHERUNG AG Verwendungszweck: Pol. 000-2891-3678 UV Unfallversicherung Schalhas Johannes - fällig 01 .06.2023 Folgeprämie meine.generali.at IBAN Zahlungsempfänger: AT861515000501088173 BIC Zahlungsempfänger: OBKLAT2LXXX Empfänger-Kennung: AT44ZZZ00000002054 Auftraggeberreferenz: 024441205036 Mandat: E0028913678-00001, 03.07.2017',
+      '01.06.2023',
+      '-29,16',
+      'EUR',
+      '01.06.2023 04:01:08:160'
+    ],
+    [
+      '01.06.2023',
+      'Zahlungsempfänger: WWK Lebensversicherung Verwendungszweck: WWK 25811281 bis 30.06.23 WWK PremiumRisk sterreich (mit konstanter VS ) SCHALHAS JOHANNES IBAN Zahlungsempfänger: DE37700500000007035540 BIC Zahlungsempfänger: BYLADEMMXXX Empfänger-Kennung: DE81WWK00000069127 Auftraggeberreferenz: L31042737329 Mandat: 25811281V001, 20.09.2016 Urspr. Empfänger: WWK Lebensversicherung auf',
+      '01.06.2023',
+      '-29,67',
+      'EUR',
+      '01.06.2023 04:28:14:002'
+    ],
+    [
+      '01.06.2023',
+      'KONFORM Dau.Nr.400/00179673 Empfänger: Margarethe Thurner Peter Grafgasse 15, 9061 KLAGE Zahlungsreferenz: Miete Neustiftgasse 72/3/6 IBAN Empfänger: AT163935800001904945 BIC Empfänger: RZKTAT2KXXX',
+      '01.06.2023',
+      '-1421,00',
+      'EUR',
+      '01.06.2023 04:48:43:636'
+    ],
+    [
+      '01.06.2023',
+      'KONFORM Dau.Nr.401/00179674 Empfänger: Margarethe Thurner Peter Grafgasse 15, 9061 KLAGE Zahlungsreferenz: Miete Neustiftgasse Garage IBAN Empfänger: AT163935800001904945 BIC Empfänger: RZKTAT2KXXX',
+      '01.06.2023',
+      '-130,00',
+      'EUR',
+      '01.06.2023 04:48:43:647'
+    ],
+    [
+      '01.06.2023',
+      'KONFORM Dau.Nr.402/00179675 Empfänger: Maja Ableitinger Verwendungszweck: Taschengeld IBAN Empfänger: AT072011184665300200 BIC Empfänger: GIBAATWWXXX',
+      '01.06.2023',
+      '-10,00',
+      'EUR',
+      '01.06.2023 04:48:43:653'
+    ],
+    [
+      '02.06.2023',
+      'Auftraggeber: Jutta Ableitinger Verwendungszweck: Miete Wohnung IBAN Auftraggeber: AT494300032526844009 BIC Auftraggeber: VBOEATWWXXX Urspr. Empfänger: Jutta Ableitinger...',
+      '02.06.2023',
+      '1000,00',
+      'EUR',
+      '02.06.2023 00:47:01:232'
+    ],
+    [
+      '02.06.2023',
+      'Zahlungsempfänger: A1 Telekom Austria Aktiengesellschaft Verwendungszweck: ------- A1 TELEKOM - YESSS. -------400001246382 IBAN Zahlungsempfänger: AT791200008353193909 BIC Zahlungsempfänger: BKAUATWWXXX Empfänger-Kennung: AT57ZZZ00000001044 Auftraggeberreferenz: 130121443352 Mandat: 8000008125197, 16.04.2022',
+      '02.06.2023',
+      '-14,99',
+      'EUR',
+      '02.06.2023 01:02:58:409'
+    ],
+    [
+      '05.06.2023',
+      'Verwendungszweck: CUP CAKES WIEN WIEN 1080 Zahlungsreferenz: POS          39,20 AT  K1   02.06. 15:06 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '02.06.2023',
+      '-39,20',
+      'EUR',
+      '03.06.2023 08:31:40:504'
+    ],
+    [
+      '05.06.2023',
+      'Zahlungsreferenz: SB-BEHEBUNG 00028763 K1   03.06. 10:59 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '03.06.2023',
+      '-130,00',
+      'EUR',
+      '03.06.2023 11:00:03:937'
+    ],
+    [
+      '05.06.2023',
+      'Zahlungsreferenz: BILLA 1033   2322  K1   03.06. 10:58 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '03.06.2023',
+      '-46,64',
+      'EUR',
+      '03.06.2023 11:14:51:259'
+    ],
+    [
+      '05.06.2023',
+      'Zahlungsreferenz: LIBRO 1150   2320  K1   03.06. 11:17 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '03.06.2023',
+      '-76,42',
+      'EUR',
+      '03.06.2023 11:28:49:047'
+    ],
+    [
+      '05.06.2023',
+      'Verwendungszweck: NANU NANA 1348 WIEN 1150 Zahlungsreferenz: POS          13,65 AT  K1   03.06. 10:43 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '03.06.2023',
+      '-13,65',
+      'EUR',
+      '05.06.2023 00:37:24:141'
+    ],
+    [
+      '05.06.2023',
+      'Verwendungszweck: TIGERS WORLD WIEN 1140 Zahlungsreferenz: POS         203,10 AT  K1   03.06. 16:08 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '03.06.2023',
+      '-203,10',
+      'EUR',
+      '05.06.2023 01:04:27:068'
+    ],
+    [
+      '07.06.2023',
+      'Zahlungsempfänger: Aladin Prosic Verwendungszweck: Essengeldabrechnung 05/2023 RG 2301589 Maja Ableitinger IBAN Zahlungsempfänger: AT902011128914241604 BIC Zahlungsempfänger: GIBAATWWXXX Empfänger-Kennung: AT14ZZZ00000074374 Auftraggeberreferenz: SWEETSALTY714319bf7bab8112ac87dd Mandat: MA30097, 10.09.2022',
+      '07.06.2023',
+      '-88,50',
+      'EUR',
+      '07.06.2023 00:56:20:408'
+    ],
+    [
+      '12.06.2023',
+      'Verwendungszweck: HM AT0123 KREMS 3500 Zahlungsreferenz: POS          64,16 AT  K1   09.06. 17:06 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '09.06.2023',
+      '-64,16',
+      'EUR',
+      '10.06.2023 08:44:40:922'
+    ],
+    [
+      '12.06.2023',
+      'Verwendungszweck: AVANTI 8624 LANGENLOIS 3550 Zahlungsreferenz: POS          70,01 AT  K1   09.06. 19:23 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '09.06.2023',
+      '-70,01',
+      'EUR',
+      '10.06.2023 12:28:43:642'
+    ],
+    [
+      '12.06.2023',
+      'Auftraggeber: Johannes Schalhas Zahlungsreferenz: Privatentnahme IBAN Auftraggeber: AT843293900001914670 BIC Auftraggeber: RLNWATWW939',
+      '12.06.2023',
+      '2000,00',
+      'EUR',
+      '12.06.2023 10:52:03:572'
+    ],
+    [
+      '12.06.2023',
+      'Zahlungsreferenz: OEAMTC       3145  K1   12.06. 16:13 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '12.06.2023',
+      '-75,94',
+      'EUR',
+      '12.06.2023 16:26:07:695'
+    ],
+    [
+      '14.06.2023',
+      'Zahlungsempfänger: WIEN ENERGIE GmbH Verwendungszweck: WAERME EC-KDNR. 8370002002, TB MAI/JUN. 2023, NO: 1070 Wien, Neustiftg asse 72/3/6 IBAN Zahlungsempfänger: AT031200000696282318 BIC Zahlungsempfänger: BKAUATWWXXX Empfänger-Kennung: AT17ZZZ00000004189 Auftraggeberreferenz: 000343570701 Mandat: 1000000142729, 01.12.2013',
+      '14.06.2023',
+      '-167,00',
+      'EUR',
+      '14.06.2023 01:09:08:262'
+    ],
+    [
+      '15.06.2023',
+      'Zahlungsempfänger: Bildungsdirektion für WienWipplingerstraße 28, 1010 Wien Verwendungszweck: KOGS (Tagesbetreuung) 329080360017 IBAN Zahlungsempfänger: AT660100000005230002 BIC Zahlungsempfänger: BUNDATWWXXX Empfänger-Kennung: AT28LS100000002536 Auftraggeberreferenz: LS124720230607001973 Mandat: LS1XX202208301000939Tagesbetreuung, 30.08.2022',
+      '15.06.2023',
+      '-70,40',
+      'EUR',
+      '15.06.2023 00:58:55:407'
+    ],
+    [
+      '21.06.2023',
+      'Zahlungsreferenz: HOFER DANKT  2322  K1   21.06. 17:14 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '21.06.2023',
+      '-57,50',
+      'EUR',
+      '21.06.2023 17:21:10:157'
+    ],
+    [
+      '26.06.2023',
+      'Zahlungsreferenz: APOLLO KINO  2520  K1   25.06. 14:40 Kartenzahlung mit Kartenfolge-Nr.: 1',
+      '25.06.2023',
+      '-17,20',
+      'EUR',
+      '25.06.2023 15:20:01:999'
+    ],
+    ... 1678 more items
+  ],
+  errors: [],
+  meta: {
+    delimiter: ';',
+    linebreak: '\n',
+    aborted: false,
+    truncated: false,
+    cursor: 388611,
+    renamedHeaders: null
+  }
+}
+Starting categorization of 1778 transactions
+stdout | repro.spec.ts > TransactionService > should parse the provided CSV file
+Parsed transactions count: 1778
+Progress calls: 179
+Last progress call: { current: 1778, total: 1778 }
+ ✓ repro.spec.ts (1 test) 3720ms
+   ✓ TransactionService (1)
+     ✓ should parse the provided CSV file  3719ms
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  23:40:10
+   Duration  4.05s (transform 52ms, setup 0ms, import 201ms, tests 3.72s, environment 0ms)
